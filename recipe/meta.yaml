@@ -1,5 +1,5 @@
 {% set name = "boto3-stubs-lite" %}
-{% set version = "1.44.13" %}
+{% set version = "1.44.15" %}
 {% set lib_version = version.split(".post")[0] %}
 
 package:
@@ -7,8 +7,8 @@ package:
   version: {{ version }}
 
 source:
-  url: https://files.pythonhosted.org/packages/7f/6d/ebc929092fe015e8983d1662f4ae6e1768d05d9878083a1e212ed4510fff/boto3_stubs_lite-{{ version }}.tar.gz
-  sha256: 9ad49c5ebc26f0cf7550ce05b407c98ef7c9d5cf46d5f758560da9eb233a2585
+  url: https://files.pythonhosted.org/packages/73/0d/f334b47a16b98d1d366e5b28826e082a446c1cd4ec2243afc446a8fefdd2/boto3_stubs_lite-{{ version }}.tar.gz
+  sha256: e9646dad7502c1b1c781cf50b647ea2abad89f976b07ad14c0207a66a9c5701d
 
 build:
   number: 0
